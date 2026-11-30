@@ -25,7 +25,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/sL2Tedej8yJmhEToF">
+  <a href="https://share.google/0hWpJN113fpleVTko">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-4527A0?style=for-the-badge&logo=google&labelColor=1A1A2E&color=CE93D8" alt="Open the Guide" />
   </a>
 </div>
@@ -206,7 +206,7 @@ Undo if needed.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/sL2Tedej8yJmhEToF">
+  <a href="https://share.google/0hWpJN113fpleVTko">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-4527A0?style=for-the-badge&logo=google&labelColor=1A1A2E&color=CE93D8" alt="Start the Guide" />
   </a>
 </div>
@@ -327,7 +327,7 @@ Yes — starts from browsing.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/sL2Tedej8yJmhEToF">
+  <a href="https://share.google/0hWpJN113fpleVTko">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-4527A0?style=for-the-badge&logo=google&labelColor=1A1A2E&color=CE93D8" alt="Open the Guide" />
   </a>
 </div>
